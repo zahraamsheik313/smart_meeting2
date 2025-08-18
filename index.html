@@ -174,9 +174,9 @@ document.getElementById("loginForm").addEventListener("submit", async function(e
 
         if (response.ok) {
             msg.textContent = "✅ Login successful!";
-            // خزني التوكن
+            
             localStorage.setItem("token", data.token);
-            // روحي على صفحة تانية
+            
             // window.location.href = "dashboard.html";
         } else {
             msg.textContent = "❌ " + (data.message || "Login failed");
@@ -190,3 +190,4 @@ document.getElementById("loginForm").addEventListener("submit", async function(e
 
 </body>
 </html>
+
